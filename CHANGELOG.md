@@ -17,7 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 *
 
-## 0.1.6 (2026-11-29) [(commits)](https://github.com/fastruby/ombu_labs-notifications/compare/v0.1.5...v0.1.6)
+## 0.1.6 (2026-11-30) [(commits)](https://github.com/fastruby/ombu_labs-notifications/compare/v0.1.5...v0.1.6)
 
 * [CHORE: Run the test suite in GitHub Actions on every PR, against Ruby 2.7 to 4.0](https://github.com/fastruby/ombu_labs-notifications/pull/11)
 * [CHORE: Update Gemfile.lock and ignore .gem binaries](https://github.com/fastruby/ombu_labs-notifications/pull/10)
